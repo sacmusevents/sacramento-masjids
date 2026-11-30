@@ -41,4 +41,11 @@ html:fullscreen .stage iframe { top: 0; height: 100%; }
 .card-x { position: absolute; top: .45em; right: .6em; font: inherit; font-size: 1.6em; line-height: 1; padding: .1em .3em; border: 0;
   background: none; color: var(--faint); cursor: pointer; }
 .card-x:hover, .card-x:focus-visible { color: var(--text2); }
+/* dark mode: set on <html> by the head script, and kept in step by the display (Appearance setting) */
+html.dark { color-scheme: dark; --bg: #0E0F13; --card: #1A1B21; --ink: #F2F2F5; --text2: #C4C4CC; --muted: #8E8E98;
+  --faint: #55565F; --blue: #7AA7FF; --line: #2A2B33; }
+html.dark .go { color: #0B1020; }
+html.dark .go:hover, html.dark .go:focus-visible { background: #9BBDFF; }
+html.dark .chooser { background: rgba(0, 0, 0, .6); }
+html.dark .err { color: #F97066; }
 .card select:focus-visible, .go:focus-visible, .bar-btn:focus-visible, .card-x:focus-visible { outline: 3px solid rgba(11, 71, 168, .35); outline-offset: 2px; }
