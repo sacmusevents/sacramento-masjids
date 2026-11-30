@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F4F8">
+  <meta name="description" content="Prayer times, Iqamah countdown and automatic Athan for northern Sacramento-area masjids. Pick your masjid once; works on phones, tablets and TVs.">
+  <title>Sacramento Masjid Prayer Times &amp; Athan</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="picker.css?v=2">
+  <!--
+    Sacramento masjid picker — https://github.com/sacmusevents/sacramento-masjids
+    This page is the outer frame of the Athan display
+    (https://github.com/sacmusevents/masjidal-athanplus-display). It sets window.ATHAN_SHELL and
+    loads the display's app.html in a full-size iframe, exactly like the display's own index.html,
+    so full screen, the address bar and the tab title belong to this page and survive the
+    display's reloads. The masjid list is masjids.json.
+  -->
+  <script>window.ATHAN_SHELL = true; window.ATHAN_PICKER = true; // this page chooses the masjid</script>
+</head>
+<body>
+  <div class="bar" id="bar" hidden>
+    <span class="bar-name" id="barName"></span>
+    <button class="bar-btn" id="btnChange" type="button">Change masjid</button>
+  </div>
+
+  <div class="stage" id="stage"></div>
+
+  <div class="chooser" id="chooser" role="dialog" aria-modal="true" aria-labelledby="chooserTitle" hidden>
+    <form class="card" id="chooserForm">
+      <button class="card-x" id="chooserClose" type="button" aria-label="Close" hidden>×</button>
+      <h1 id="chooserTitle">Choose your masjid</h1>
+      <p class="sub">Prayer times, Iqamah countdown and automatic Athan, straight from the masjid's own schedule.</p>
+      <label for="masjidSelect" class="lbl">Masjid</label>
+      <select id="masjidSelect" required></select>
+      <p class="where" id="where"></p>
+      <button class="go" type="submit">Show prayer times</button>
+      <p class="fine">Your choice is remembered on this device. Don't see your masjid? It needs to use Masjidal / AthanPlus for its times.</p>
+      <p class="err" id="err" role="alert" hidden></p>
+    </form>
+  </div>
+
+  <noscript>This page needs JavaScript to show the prayer times.</noscript>
+  <script src="picker.js?v=2"></script>
+</body>
+</html>

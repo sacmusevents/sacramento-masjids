@@ -1,0 +1,10 @@
+{
+  "name": "Sacramento Masjid Prayer Times & Athan",
+  "description": "Prayer times and automatic Athan for northern Sacramento-area masjids.",
+  "short_name": "Masjid Times",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#F5F4F8",
+  "theme_color": "#F5F4F8",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

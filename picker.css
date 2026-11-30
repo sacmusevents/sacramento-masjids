@@ -1,0 +1,44 @@
+/* Same palette as the Athan display (css/style.css there) */
+:root { --bg: #F5F4F8; --card: #fff; --ink: #14161F; --text2: #3A3F55; --muted: #6B7086; --faint: #A4A8B8;
+  --blue: #0B47A8; --line: #E4E3EC; --bar-h: 34px; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--ink);
+  font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+
+/* quiet top bar: masjid name and "Change masjid"; hidden in full screen */
+.bar { position: fixed; top: 0; left: 0; right: 0; height: var(--bar-h); z-index: 2; display: flex; align-items: center;
+  justify-content: space-between; gap: 1em; padding: 0 .9em; background: var(--bg); border-bottom: 1px solid var(--line);
+  font-size: .85em; color: var(--muted); }
+.bar[hidden] { display: none; }
+.bar-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-btn { font: inherit; color: var(--blue); background: none; border: 0; padding: .3em .2em; cursor: pointer; white-space: nowrap; }
+.bar-btn:hover, .bar-btn:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+
+.stage iframe { position: fixed; top: var(--bar-h); left: 0; width: 100%; height: calc(100% - var(--bar-h)); border: 0; display: block; }
+.bar[hidden] + .stage iframe, .is-fs .stage iframe { top: 0; height: 100%; }
+.is-fs .bar { display: none; }
+html:fullscreen .bar { display: none; }
+html:fullscreen .stage iframe { top: 0; height: 100%; }
+@media (display-mode: fullscreen) { .bar { display: none; } .stage iframe { top: 0; height: 100%; } }
+
+/* chooser: first visit, and "Change masjid" */
+.chooser { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; padding: 1em;
+  background: rgba(20, 22, 31, .45); }
+.chooser[hidden] { display: none; }
+.card { position: relative; width: min(30em, 100%); background: var(--card); border-radius: 22px; padding: 1.8em 1.7em 1.5em;
+  box-shadow: 0 20px 60px rgba(20, 22, 31, .25); }
+.card h1 { margin: 0 0 .25em; font-size: 1.55em; color: var(--blue); }
+.sub { margin: 0 0 1.2em; color: var(--muted); font-size: .95em; }
+.lbl { display: block; font-weight: 600; font-size: .9em; margin-bottom: .35em; color: var(--text2); }
+.card select { width: 100%; font: inherit; font-size: 1.1em; color: var(--ink); background: var(--card); border: 1px solid var(--line);
+  border-radius: 12px; padding: .6em .7em; min-height: 48px; }
+.where { min-height: 1.4em; margin: .45em 0 1em; color: var(--muted); font-size: .88em; }
+.go { width: 100%; font: inherit; font-size: 1.1em; font-weight: 600; color: #fff; background: var(--blue); border: 0; border-radius: 12px;
+  padding: .75em; min-height: 50px; cursor: pointer; }
+.go:hover, .go:focus-visible { background: #0A3D90; }
+.fine { margin: 1em 0 0; color: var(--faint); font-size: .8em; }
+.err { margin: .8em 0 0; color: #B3261E; font-size: .9em; }
+.card-x { position: absolute; top: .45em; right: .6em; font: inherit; font-size: 1.6em; line-height: 1; padding: .1em .3em; border: 0;
+  background: none; color: var(--faint); cursor: pointer; }
+.card-x:hover, .card-x:focus-visible { color: var(--text2); }
+.card select:focus-visible, .go:focus-visible, .bar-btn:focus-visible, .card-x:focus-visible { outline: 3px solid rgba(11, 71, 168, .35); outline-offset: 2px; }
