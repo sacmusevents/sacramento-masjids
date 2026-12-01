@@ -54,6 +54,15 @@ are shared between this page and the display opened directly, in the same browse
 
 No API keys or secrets are used anywhere: Masjidal's schedule endpoint is public.
 
+## Visit counter
+
+Visits are counted with an invisible [Stats4U](https://www.stats4u.net) counter (#5246210308,
+design `980`: a 1×1 transparent pixel with no link, so visitors see nothing). It is one `async`
+`<script>` at the end of `index.html`; if it is blocked or offline the page works the same.
+
+- **See the numbers:** https://www.stats4u.net/live/5246210308
+- The display's own counter sits only in its outer page, so visits here are not counted twice.
+
 ## Files
 
 | File | Purpose |

@@ -23,3 +23,6 @@
 - **Local testing:** serve the parent folder that holds both repos side by side, e.g.
   `python3 -m http.server 8766` in `~/Documents/Github-sacmusevents`, then open
   `http://localhost:8766/sacramento-masjids/`.
+- **Visit counter.** One invisible Stats4U `<script>` (`data-id="5246210308"`, `data-style="980"`,
+  `async`) at the end of `index.html`. Keep it last and never let the page depend on it. Results:
+  `https://www.stats4u.net/live/5246210308`.
