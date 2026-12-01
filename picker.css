@@ -2,7 +2,7 @@
 :root { --bg: #F5F4F8; --card: #fff; --ink: #14161F; --text2: #3A3F55; --muted: #6B7086; --faint: #A4A8B8;
   --blue: #0B47A8; --line: #E4E3EC; --bar-h: 34px; }
 * { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--ink);
+html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--bg); color: var(--ink);
   font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
 
 /* quiet top bar: masjid name and "Change masjid"; hidden in full screen */
