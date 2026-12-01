@@ -11,7 +11,7 @@
   this page chooses the masjid: the display keeps the masjid params in its URL across reloads, and
   hides its "from this link" banner and its own masjid form. Needs display v1.0.0 + the
   `PICKER` change (cache v31 or later).
-- **Params.** `picker.js` sets `masjid`, `tz`, `name` and `title` for the display; any other query
+- **Params.** `picker.js` sets `masjid`, `tz` and `name` for the display (no `title`: the top bar already names the masjid, so the display shows no heading); any other query
   params (e.g. `?now=2026-11-30T05:40` for testing) pass through unchanged.
 - **Times are never calculated.** Every masjid must publish its times on Masjidal; the list holds
   only IDs and labels.

@@ -37,7 +37,7 @@
   function show(m) {
     current = m;
     var q = ['masjid=' + encodeURIComponent(m.id), 'tz=' + encodeURIComponent(m.tz || TZ),
-      'name=' + encodeURIComponent(m.name), 'title=' + encodeURIComponent(m.name)].concat(passThrough());
+      'name=' + encodeURIComponent(m.name)].concat(passThrough()); // no title=: the bar above already names the masjid
     var qs = '?' + q.join('&');
     if (history.replaceState) history.replaceState(null, '', location.pathname + qs + location.hash);
     // a fresh iframe per masjid: nothing of the previous one's page state carries over

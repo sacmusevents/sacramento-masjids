@@ -25,7 +25,7 @@ for how the Athan works and how to set up a TV or tablet.
 | Field | Required | Meaning |
 |---|---|---|
 | `id` | yes | The masjid's Masjidal ID: the `masjid_id=…` part of its AthanPlus / Masjidal timetable link |
-| `name` | yes | Shown in the dropdown and as the title |
+| `name` | yes | Shown in the dropdown and in the top bar |
 | `city` | no | The dropdown is grouped by city |
 | `zip` | no | 5 digits; for a future zip-code search |
 | `address` | no | Shown under the dropdown |
