@@ -42,6 +42,12 @@ The same check runs on GitHub on every change to the list and every Monday, and 
 stops returning prayer times. Masjids that don't publish their times on Masjidal can't be listed:
 times always come from the masjid's own schedule and are never calculated.
 
+## A masjid that isn't listed
+
+Choose **Another masjid…** at the end of the list and enter its Masjidal ID (the `masjid_id=` part of its AthanPlus or Masjidal link), with an optional name. The ID is checked with Masjidal before it's used; the device's time zone is used, and the choice is remembered on that device like a list choice.
+
+When an entered ID checks out, the page sends one event to its visit counter (once per masjid per device) so popular masjids can be added to the list. Only the ID is sent, scrambled (not plain text, not encryption: the key is public). Decode the counter's `e-…` event names with `node scripts/decode-entry.js e-…`.
+
 ## How it works
 
 `index.html` is the display's outer frame: it sets `window.ATHAN_SHELL = true` and loads the

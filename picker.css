@@ -30,7 +30,7 @@ html:fullscreen .stage iframe { top: 0; height: 100%; }
 .card h1 { margin: 0 0 .25em; font-size: 1.55em; color: var(--blue); }
 .sub { margin: 0 0 1.2em; color: var(--muted); font-size: .95em; }
 .lbl { display: block; font-weight: 600; font-size: .9em; margin-bottom: .35em; color: var(--text2); }
-.card select { width: 100%; font: inherit; font-size: 1.1em; color: var(--ink); background: var(--card); border: 1px solid var(--line);
+.card select, .card input { width: 100%; font: inherit; font-size: 1.1em; color: var(--ink); background: var(--card); border: 1px solid var(--line);
   border-radius: 12px; padding: .6em .7em; min-height: 48px; }
 .where { min-height: 1.4em; margin: .45em 0 1em; color: var(--muted); font-size: .88em; }
 .go { width: 100%; font: inherit; font-size: 1.1em; font-weight: 600; color: #fff; background: var(--blue); border: 0; border-radius: 12px;
@@ -48,4 +48,10 @@ html.dark .go { color: #0B1020; }
 html.dark .go:hover, html.dark .go:focus-visible { background: #9BBDFF; }
 html.dark .chooser { background: rgba(0, 0, 0, .6); }
 html.dark .err { color: #F97066; }
-.card select:focus-visible, .go:focus-visible, .bar-btn:focus-visible, .card-x:focus-visible { outline: 3px solid rgba(11, 71, 168, .35); outline-offset: 2px; }
+.card select:focus-visible, .card input:focus-visible, .go:focus-visible, .bar-btn:focus-visible, .card-x:focus-visible { outline: 3px solid rgba(11, 71, 168, .35); outline-offset: 2px; }
+
+/* "Another masjid…": a Masjidal ID (checked live) and an optional name */
+.other .lbl { margin-top: .2em; }
+.other input { margin-bottom: .7em; }
+.other .where { margin-top: -.3em; }
+.other code { font-size: .9em; }

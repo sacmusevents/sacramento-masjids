@@ -11,7 +11,7 @@
   <title>Sacramento Masjid Prayer Times &amp; Athan</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="picker.css?v=4">
+  <link rel="stylesheet" href="picker.css?v=5">
   <!--
     Sacramento masjid picker — https://github.com/sacmusevents/sacramento-masjids
     This page is the outer frame of the Athan display
@@ -38,14 +38,21 @@
       <label for="masjidSelect" class="lbl">Masjid</label>
       <select id="masjidSelect" required></select>
       <p class="where" id="where"></p>
+      <div class="other" id="otherBox" hidden>
+        <label for="otherId" class="lbl">Masjidal ID</label>
+        <input id="otherId" maxlength="32" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="e.g. 0Lbpzqdo">
+        <label for="otherName" class="lbl">Name (optional)</label>
+        <input id="otherName" maxlength="80" autocomplete="off">
+        <p class="where">The <code>masjid_id=</code> part of the masjid's AthanPlus or Masjidal link.</p>
+      </div>
       <button class="go" type="submit">Show prayer times</button>
-      <p class="fine">Your choice is remembered on this device. Don't see your masjid? It needs to use Masjidal / AthanPlus for its times.</p>
+      <p class="fine">Your choice is remembered on this device. Not listed? Choose “Another masjid…” and enter its Masjidal ID.</p>
       <p class="err" id="err" role="alert" hidden></p>
     </form>
   </div>
 
   <noscript>This page needs JavaScript to show the prayer times.</noscript>
-  <script src="picker.js?v=4"></script>
+  <script src="picker.js?v=6"></script>
   <!-- Visit counter (Stats4U #5246210308): design 980 is an invisible 1x1 pixel, nothing shows on screen.
        Results: https://www.stats4u.net/live/5246210308 -->
   <script src="https://www.stats4u.net/s4u.js" data-id="5246210308" data-style="980" async></script>

@@ -26,3 +26,4 @@
 - **Visit counter.** One invisible Stats4U `<script>` (`data-id="5246210308"`, `data-style="980"`,
   `async`) at the end of `index.html`. Keep it last and never let the page depend on it. Results:
   `https://www.stats4u.net/live/5246210308`.
+- **Entered-by-ID usage note.** `note()` in `picker.js` sends `s4u.event('e-' + encode(id))` once per ID per device after the Masjidal check. Only the ID, never the typed name. `encode` = XOR with the public `KEY` + lowercase base32 (the counter only keeps `[a-z0-9_-]` names); `scripts/decode-entry.js` must stay its exact inverse.
