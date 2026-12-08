@@ -27,6 +27,12 @@ html:fullscreen .stage iframe { top: 0; height: 100%; }
 .chooser[hidden] { display: none; }
 .card { position: relative; width: min(30em, 100%); background: var(--card); border-radius: 22px; padding: 1.8em 1.7em 1.5em;
   box-shadow: 0 20px 60px rgba(20, 22, 31, .25); }
+/* deprecation notice at the top of the chooser (this repo is retired) */
+.dep { margin: 0 0 1.2em; padding: .6em .8em; font-size: .85em; line-height: 1.45; color: #7A4B00;
+  background: #FFF4E0; border: 1px solid #F0C97A; border-radius: 10px; }
+.dep a { color: inherit; font-weight: 700; text-underline-offset: .15em; }
+html.dark .dep { color: #FFD9A0; background: rgba(240, 180, 80, .12); border-color: rgba(240, 180, 80, .4); }
+
 .card h1 { margin: 0 0 .25em; font-size: 1.55em; color: var(--blue); }
 .sub { margin: 0 0 1.2em; color: var(--muted); font-size: .95em; }
 .lbl { display: block; font-weight: 600; font-size: .9em; margin-bottom: .35em; color: var(--text2); }
